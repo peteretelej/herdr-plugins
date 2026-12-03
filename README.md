@@ -5,9 +5,7 @@ directory per plugin under `plugins/`, installable individually.
 
 An example of some of the plugins in action (agent-tab-name & opencode-cost-tokens) to show custom tab names, context usage and tokens per second.
 
-<img width="340" height="165" alt="image" src="https://github.com/user-attachments/assets/0187ba40-5bae-47c7-b76e-0c6dd9f709db" />
-
-
+<img width="312" height="200" alt="image" src="https://github.com/user-attachments/assets/2c0df69a-1032-4a5e-a187-e76a80dbc67b" />
 
 ## Plugins
 
